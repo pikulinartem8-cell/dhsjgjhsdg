@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Шахматный урок - Вступление</title>
+  <link rel="stylesheet" href="./base.css">
+</head>
+<body>
+  <header class="topbar container">
+    <strong>Открытый урок по шахматам</strong>
+    <nav>
+      <a class="active" href="./index.html">Вступление</a>
+      <a href="./theory.html">Подробная теория</a>
+      <a href="./trainer.html">Тренажер задач</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="pill">Погружение в мир шахмат</p>
+        <h1>Король садится на трон и открывает шахматный урок</h1>
+        <p>
+          Добро пожаловать в шахматное королевство. Здесь вы пройдете путь от древней истории
+          до современных принципов игры: как строится дебют, почему важен центр, чем тактика
+          отличается от стратегии и как мыслить на несколько ходов вперед.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="./theory.html">Перейти к теории</a>
+          <a class="btn" href="./trainer.html">Открыть тренажер</a>
+        </div>
+      </div>
+
+      <div class="throne-scene" aria-label="Король на троне">
+        <div class="curtain curtain-left"></div>
+        <div class="curtain curtain-right"></div>
+        <div class="throne-shape" aria-hidden="true">
+          <svg viewBox="0 0 300 220" role="img" aria-label="Трон">
+            <path d="M35 188 L265 188 L240 85 L60 85 Z" fill="#b38748"></path>
+            <rect x="70" y="40" width="160" height="58" rx="10" fill="#8e5f2d"></rect>
+            <rect x="88" y="56" width="124" height="18" rx="8" fill="#c9a166"></rect>
+            <rect x="52" y="85" width="20" height="70" rx="6" fill="#8a5528"></rect>
+            <rect x="228" y="85" width="20" height="70" rx="6" fill="#8a5528"></rect>
+            <circle cx="70" cy="38" r="10" fill="#d9b477"></circle>
+            <circle cx="230" cy="38" r="10" fill="#d9b477"></circle>
+          </svg>
+        </div>
+        <div id="king" class="king" title="Шахматный король">
+          <svg viewBox="0 0 120 150" role="img" aria-label="Король">
+            <g>
+              <path d="M60 8 L60 26" stroke="#e9d7aa" stroke-width="6" stroke-linecap="round"></path>
+              <path d="M51 17 L69 17" stroke="#e9d7aa" stroke-width="6" stroke-linecap="round"></path>
+              <path d="M38 42 L82 42 L74 62 L46 62 Z" fill="#e4c88b"></path>
+              <path d="M28 128 L92 128 L85 74 L35 74 Z" fill="#f3e1b9"></path>
+              <path d="M23 138 L97 138 L95 145 L25 145 Z" fill="#ccb07a"></path>
+              <circle cx="60" cy="96" r="7" fill="#b48d4a"></circle>
+            </g>
+          </svg>
+        </div>
+        <p id="kingSpeech" class="speech hidden">
+          «Добро пожаловать! Сегодня вы узнаете, как шахматы прошли путь через века и почему
+          каждая сильная партия начинается с хорошего понимания стратегии.»
+        </p>
+      </div>
+    </section>
+
+    <section class="card grid-2">
+      <article>
+        <h2>Что вы изучите на этом сайте</h2>
+        <ul>
+          <li>Происхождение шахмат и путь игры от Индии до современной Европы.</li>
+          <li>Ключевые принципы дебюта: развитие, центр, безопасность короля.</li>
+          <li>Базовые тактические идеи: связка, вилка, вскрытое нападение, отвлечение.</li>
+          <li>Переход от отдельных ходов к системному позиционному плану.</li>
+        </ul>
+      </article>
+      <article>
+        <h2>Разделы</h2>
+        <ul>
+          <li><strong>Вступление</strong> — тематическая сцена и навигация.</li>
+          <li><strong>Подробная теория</strong> — расширенные объяснения с картой истории.</li>
+          <li><strong>Тренажер задач</strong> — практические комбинации и работа со стрелками.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <script src="./intro.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+.trainer-layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 560px) minmax(280px, 1fr);
+  gap: 16px;
+}
+
+.board-wrap {
+  position: relative;
+  width: min(560px, 88vw);
+  aspect-ratio: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 3px solid #5f4b87;
+  box-shadow: 0 14px 24px rgba(0, 0, 0, 0.35), inset 0 0 0 1px rgba(241, 213, 156, 0.15);
+}
+
+.board {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+}
+
+.square {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  appearance: none;
+  font-size: clamp(24px, 4vw, 48px);
+  cursor: pointer;
+}
+
+.square.light {
+  background: #f3dfbf;
+}
+
+.square.dark {
+  background: #b98755;
+}
+
+.square.selected {
+  outline: 4px solid #ffd878;
+  outline-offset: -4px;
+}
+
+.square.target::after {
+  content: "";
+  width: 26%;
+  height: 26%;
+  border-radius: 50%;
+  background: rgba(128, 71, 210, 0.48);
+}
+
+.coord {
+  position: absolute;
+  pointer-events: none;
+  color: rgba(0, 0, 0, 0.55);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.coord.file {
+  bottom: 2px;
+  right: 2px;
+}
+
+.coord.rank {
+  top: 2px;
+  left: 2px;
+}
+
+.arrow-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.side-panel {
+  background: linear-gradient(165deg, #2d2442, #211a31);
+  border: 1px solid #66508f;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: inset 0 0 0 1px rgba(241, 213, 156, 0.1);
+}
+
+.stats {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  background: #211c31;
+  border: 1px solid #67558f;
+  padding: 8px;
+  border-radius: 10px;
+  min-width: 88px;
+}
+
+.stat span {
+  display: block;
+  color: #b8c5e0;
+  font-size: 12px;
+}
+
+.stat strong {
+  font-size: 22px;
+}
+
+.feedback {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #73619b;
+  background: #231d33;
+}
+
+.feedback.ok {
+  border-color: #429f5d;
+  background: #193725;
+}
+
+.feedback.error {
+  border-color: #c35f5f;
+  background: #3e2323;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.btn {
+  border: 1px solid #8368bb;
+  background: linear-gradient(160deg, #5e4890, #44326f);
+  color: #fff8e8;
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #f1d49a, #c99845);
+  color: #2f2106;
+  border: none;
+}
+
+.btn:disabled {
+  opacity: 0.58;
+  cursor: not-allowed;
+}
+
+.small {
+  font-size: 13px;
+}
+
+.select {
+  width: 100%;
+  background: #221b33;
+  color: #f8efd8;
+  border: 1px solid #75609f;
+  border-radius: 8px;
+  padding: 7px;
+}
+
+@media (max-width: 980px) {
+  .trainer-layout {
+    grid-template-columns: 1fr;
+  }
+}

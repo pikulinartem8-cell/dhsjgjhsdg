@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Шахматный урок - Тренажер задач</title>
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./trainer.css">
+</head>
+<body>
+  <header class="topbar container">
+    <strong>Открытый урок по шахматам</strong>
+    <nav>
+      <a href="./index.html">Вступление</a>
+      <a href="./theory.html">Подробная теория</a>
+      <a class="active" href="./trainer.html">Тренажер задач</a>
+    </nav>
+  </header>
+
+  <main class="container stack">
+    <section class="card">
+      <p class="pill">Режим практики</p>
+      <h1>Тренажер задач «Страна шахмат»</h1>
+      <p>
+        Здесь решаются не только простые ходы: часть задач идет как мини-комбинации в несколько полуходов.
+        Учитель может рисовать свои стрелки на доске и показывать идею классу.
+      </p>
+    </section>
+
+    <section class="card trainer-layout">
+      <div class="board-panel">
+        <div class="board-wrap">
+          <div id="board" class="board"></div>
+          <svg id="hintArrowLayer" class="arrow-layer" viewBox="0 0 800 800" preserveAspectRatio="none"></svg>
+          <svg id="drawArrowLayer" class="arrow-layer" viewBox="0 0 800 800" preserveAspectRatio="none"></svg>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <h2 id="puzzleTitle">Задача</h2>
+        <p id="puzzleDescription" class="muted">Описание задачи</p>
+
+        <div class="stats">
+          <div class="stat"><span>Решено</span><strong id="solvedCount">0</strong></div>
+          <div class="stat"><span>Серия</span><strong id="streakCount">0</strong></div>
+          <div class="stat"><span>Шаг</span><strong id="lineStep">1/1</strong></div>
+        </div>
+
+        <div id="feedback" class="feedback">Ход белых: найди лучший ход.</div>
+
+        <div class="controls">
+          <button id="hintBtn" class="btn">Подсказка</button>
+          <button id="resetBtn" class="btn">Сброс позиции</button>
+          <button id="nextBtn" class="btn primary" disabled>Следующая задача</button>
+        </div>
+
+        <h3>Стрелки учителя</h3>
+        <p class="muted small">Включите режим и кликните: начало стрелки -> конец стрелки.</p>
+        <div class="controls">
+          <button id="toggleDrawBtn" class="btn">Режим стрелок: выкл</button>
+          <button id="clearDrawBtn" class="btn">Очистить стрелки</button>
+        </div>
+
+        <label class="small" for="arrowColor">Цвет стрелок</label>
+        <select id="arrowColor" class="select">
+          <option value="#ff5252">Красный</option>
+          <option value="#ffd54f">Желтый</option>
+          <option value="#4fc3f7">Голубой</option>
+          <option value="#7cff72">Зеленый</option>
+        </select>
+      </aside>
+    </section>
+  </main>
+
+  <script src="./trainer.js"></script>
+</body>
+</html>
